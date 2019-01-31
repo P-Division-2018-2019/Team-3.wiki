@@ -10,11 +10,11 @@
 ### 5)Monitoring the performance of the bot.
 ### 6)Moving black and lowering the bucket for haulage.
 ## Rank the objectives in order of decreasing value of importance and the list is: 
-### 1.Carrying capacity 
-### 2.semi-automated
-### 3.Remote controller
+### 1.Carrying capacity. 
+### 2.semi-automated.
+### 3.Remote controller.
 ### 4.portability.
-## Based on the information gathered through interaction with client,initial survey and completing phase 
+###  Based on the information gathered through interaction with client,initial survey and completing phase 
 ## The problem definition is formulated as fallow:
 ## problem definition version 1.1:
 ### Design a excavation bot which has carrying capacity,should be semi automated,controlled by remote must be portables with wheels. 
