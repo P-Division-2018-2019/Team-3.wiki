@@ -52,6 +52,9 @@
 10.Whether the excavation bot should be fully automated or semi-automated?
 |-----------------------------------------------------------------------------------------------------------|
 
+## Identify the client's objectives
+## Step 1 :Prepare a list of design objectives
+
 
 
 ## Rank the objectives in order of decreasing value of importance and the list is: 
