@@ -54,15 +54,12 @@
 
 ## Identify the client's objectives
 ## Step 1 :Prepare a list of design objective
-| SI.NO   |     Objective           |                                                                                                               |---------|-------------------------|
+| SI.NO   |     Objective           |
+|---------|-------------------------|                                                                                                               
 |    01   |Portable with wheels     |
-|---------|-------------------------|
 |    02   | It is semi automated    |
-|---------|-------------------------|
 |    03   | It should have carrying capacity|
-|---------|--------------------------|
 |    04   | Remote controller        |
-|---------|--------------------------|
 
 
 ## Rank the objectives in order of decreasing value of importance and the list is: 
