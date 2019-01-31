@@ -56,7 +56,7 @@
 ## Step 1 :Prepare a list of design objective
 | SI.NO   |     Objective           |                                                                                                               |---------|-------------------------|
 |    01   |Portable with wheels     |
-|---------|-------------------------|
+
 |    02   | It is semi automated    |
 |------------------------------------------------------------------------------------------------------------|
 03  It should have carrying capacity
