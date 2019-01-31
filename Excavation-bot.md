@@ -12,6 +12,8 @@
 ### References:
 [1]https://www.researchgate.net/publication/221786415_Robotic_Excavation
 [2]https://pdfs.semanticscholar.org/3997/4fe2768b13b70f35ed7644944f6fefb41d3a.pdf
+[3]https://create.arduino.cc/projecthub/andriy-baranov/smartphone-controlled-arduino-4wd-robot-car-14d239
+[4]https://www.researchgate.net/publication/220474424_Feasibility_Study_on_an_Excavation-Type_Demining_Robot
 
 
 
