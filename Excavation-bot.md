@@ -9,6 +9,49 @@
 ### 4)This mechanism can cope with all type digging and collecting soil sample.
 ### 5)Monitoring the performance of the bot.
 ### 6)Moving black and lowering the bucket for haulage.
+### References:
+[1]https://www.researchgate.net/publication/221786415_Robotic_Excavation
+[2]https://pdfs.semanticscholar.org/3997/4fe2768b13b70f35ed7644944f6fefb41d3a.pdf
+
+
+
+###  Designers: Komal,Ashritha.
+###  Client: Jyothi Gadad
+###  Users: mallikarjun,Naveen.
+|                               Questions such as                                                           |
+|-----------------------------------------------------------------------------------------------------------|
+1.What purpose should excavation bot serve?
+(digging,drilling)
+|-----------------------------------------------------------------------------------------------------------|
+2.How much load it has to carry?
+(500-600gm)
+|-----------------------------------------------------------------------------------------------------------|
+3.What should be the weight of excavation bot?
+(1.5-2Kg)
+|-----------------------------------------------------------------------------------------------------------|
+4.What is your budget?
+(2000-3000Rs)
+|-----------------------------------------------------------------------------------------------------------|
+5.What is the time duration to build excavation bot?
+(2-3 months)
+|-----------------------------------------------------------------------------------------------------------|
+6.What should be the dimensions of excavation bot?
+(20-30cm)
+|-----------------------------------------------------------------------------------------------------------|
+7.What kind of environment excavation bot should have?
+(wheel,chain roller)
+|-----------------------------------------------------------------------------------------------------------|
+8.Through what kind of device the bot should operate?
+(mobile,remote,laptop)
+|-----------------------------------------------------------------------------------------------------------|
+9.At what distance you are going to operate the device?
+(few meters)
+|-----------------------------------------------------------------------------------------------------------|
+10.Whether the excavation bot should be fully automated or semi-automated?
+|-----------------------------------------------------------------------------------------------------------|
+
+
+
 ## Rank the objectives in order of decreasing value of importance and the list is: 
 ### 1.Carrying capacity. 
 ### 2.semi-automated.
