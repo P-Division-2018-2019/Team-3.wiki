@@ -53,11 +53,11 @@
 
 ## 1.2 prioritize the identified desugn objectives.
 ## priority among varius objectives is set through a technique called pair-wise comparison chart(PCC)
-|Objectives|cost|semi-automated|Remote contoller|Carrying capacity|Total score|
+|Objectives|Portibility|semi-automated|Remote controller|Carrying capacity|Total score|
 |---------|------|-------------|----------------|-----------------|-----------|
 |Portibility|xxxx|0   |          0             |        0          |  0|
 |Semi-automated|  1| xxxx| 1           |   0    |        2            |
-|Remote conroller|      1   |      0   |       xxxx    |0        |      1          |
+|Remote controller|      1   |      0   |       xxxx    |0        |      1          |
 |Carrying capacity|  1   |       1      |  1          |xxxx           |         3      |
 
 
