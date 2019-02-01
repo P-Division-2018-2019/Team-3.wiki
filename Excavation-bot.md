@@ -88,7 +88,15 @@
 ### 5.Movement of the bot should be through wheels.
 ### 6.It should carry up to 500 grams.
 ## Problem definition version 1.2:
-### design a excavation bot which has carrying capacity,should be cost efficient,semi-automated,operated by remote.It should cost 3000 rs, weigh about 2 kg,dimensions should be 30*25 cm,should possess the tracked wheels for movement,should be ready within 2 months.  
+### design a excavation bot which has carrying capacity,should be cost efficient,semi-automated,operated by remote.It should cost 3000 rs, weigh about 2 kg,dimensions should be 30*25 cm ,should possess the tracked wheels for movement,should be ready within 2 months.  
+## 1.3 Establish functions:
+### 1.Forward and backward movement.
+### 2.Digging.
+### 3.It carries and put offs the load.
+### 4.It will sense the nearby object.
+### 5.It rotates 360 degree.
+## Problem definitionversion 1.3
+### Design a excavation which has carrying capacity,should be semi-automated,controlled by remote and must be portable with wheels.It should cost 3000 rupees ,weigh about 2kg,dimensions should be 30*25 cm,should possess traced wheel for movement and should be ready within 2 months.The function of bot is digging,it will sense the near objects,forward and backward movement,carries and put offs the load,rotates 360 degree.
 
 
 
