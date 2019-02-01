@@ -1,5 +1,5 @@
 ## Gathering pertinent information
-### The Excavation bot project proposes to develop a platforms suitable for undertaking scientific exploration in different environment.Excavation is process of removing soil,digging out and loading it.The bot is also controlled by the versatile,open source arduino microprocesser and carry half kilogram of payload.Bot keep running on the battery therefore power management is a important factor.There are two types of machines in general,rotary and cyclic.The work here is intended for automation of cyclic excavating machine.
+### The Excavation bot project proposes to develop a platforms suitable for undertaking scientific exploration in different environment.Excavation is process of removing soil,digging out and loading it.The bot is also controlled by the versatile,open source arduino microprocesser and carry half kilogram of payload.Bot keep running on the battery therefore power management is a important factor.There are two types of machines in general,rotatory and cyclic.The work here is intended for automation of cyclic excavating machine.
 ![](http://www.q-bot.co/img/technology/spraybot.png)
 ***
 ### Excavation bot depends on following factors:
@@ -8,7 +8,7 @@
 ### 3)Approach edge of burrowing depth predominantly relies upon condition.
 ### 4)This mechanism can cope with all type digging and collecting soil sample.
 ### 5)Monitoring the performance of the bot.
-### 6)Moving black and lowering the bucket for haulage.
+### 6)Moving back and lowering the bucket for haulage.
 ### References:
 [1]https://www.researchgate.net/publication/221786415_Robotic_Excavation
 [2]https://pdfs.semanticscholar.org/3997/4fe2768b13b70f35ed7644944f6fefb41d3a.pdf
@@ -18,39 +18,29 @@
 
 
 ###  Designers: Komal,Ashritha.
-###  Client: Jyothi Gadad
-###  Users: mallikarjun,Naveen.
+###  Client: Miss Jyothi Gadad.
+###  Users: Mallikarjun,Naveen.
 |                               Questions such as                                                           |
 |-----------------------------------------------------------------------------------------------------------|
 1.What purpose should excavation bot serve?
 (digging,drilling)
-|-----------------------------------------------------------------------------------------------------------|
 2.How much load it has to carry?
 (500-600gm)
-|-----------------------------------------------------------------------------------------------------------|
 3.What should be the weight of excavation bot?
 (1.5-2Kg)
-|-----------------------------------------------------------------------------------------------------------|
 4.What is your budget?
 (2000-3000Rs)
-|-----------------------------------------------------------------------------------------------------------|
 5.What is the time duration to build excavation bot?
 (2-3 months)
-|-----------------------------------------------------------------------------------------------------------|
 6.What should be the dimensions of excavation bot?
 (20-30cm)
-|-----------------------------------------------------------------------------------------------------------|
 7.What kind of environment excavation bot should have?
 (wheel,chain roller)
-|-----------------------------------------------------------------------------------------------------------|
 8.Through what kind of device the bot should operate?
 (mobile,remote,laptop)
-|-----------------------------------------------------------------------------------------------------------|
 9.At what distance you are going to operate the device?
 (few meters)
-|-----------------------------------------------------------------------------------------------------------|
 10.Whether the excavation bot should be fully automated or semi-automated?
-|-----------------------------------------------------------------------------------------------------------|
 
 ## Identify the client's objectives
 ## Step 1 :Prepare a list of design objective
