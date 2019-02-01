@@ -34,12 +34,12 @@
 (2-3 months)
 6.What should be the dimensions of excavation bot?
 (20-30cm)
-7.What kind of environment excavation bot should have?
-(wheel,chain roller)
-8.Through what kind of device the bot should operate?
-(mobile,remote,laptop)
-9.At what distance you are going to operate the device?
-(few meters)
+7.Where you are going to operate the bot?
+(all kinds of Terran)
+8.From what device do you want to operate?
+(remote controller, bluetooth controller )
+9.Do you need a sensor to detect the object ?
+(yes)
 10.Whether the excavation bot should be fully automated or semi-automated?
 
 ## Identify the client's objectives
