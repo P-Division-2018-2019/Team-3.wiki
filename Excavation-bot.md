@@ -71,14 +71,14 @@
 ## problem definition version 1.1:
 ### Design a excavation bot which has carrying capacity,should be semi automated,controlled by remote must be portables with wheels. 
 ## 1.3 Identify constraints:
-### 1.The cost should be 3000 rs.
+### 1.The cost should be 3000 rupees.
 ### 2.The weight of bot should not exceed 2 kg.
 ### 3.The bot should be completed within 2 months.
 ### 4.The dimensions should be 30*25 cm.
 ### 5.Movement of the bot should be through wheels.
 ### 6.It should carry up to 500 grams.
 ## Problem definition version 1.2:
-### Design a excavation bot which has carrying capacity,should be cost efficient,semi-automated,operated by remote.It should cost 3000 rs, weigh about 2 kg,dimensions should be 30*25 cm ,should possess the tracked wheels for movement,should be ready within 2 months.  
+### Design a excavation bot which has carrying capacity,should be cost efficient,semi-automated,operated by remote.It should cost 3000 rupees, weigh about 2 kg,dimensions should be 30*25 cm ,should possess the tracked wheels for movement,should be ready within 2 months.  
 ## 1.3 Establish functions:
 ### 1.Forward and backward movement.
 ### 2.Digging.
