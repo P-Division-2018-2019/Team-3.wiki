@@ -46,26 +46,26 @@
 ## Step 1 :Prepare a list of design objective
 | SI.NO   |     Objective           |
 |---------|-------------------------|                                                                                                               
-|    01   |Portable with wheels     |
+|    01   |Portable    |
 |    02   | It is semi automated    |
 |    03   | It should have carrying capacity|
-|    04   | Remote controller        |
+|    04   | Remotelly control        |
 
-## 1.2 prioritize the identified desugn objectives.
-## priority among varius objectives is set through a technique called pair-wise comparison chart(PCC)
-|Objectives|Portibility|semi-automated|Remote controller|Carrying capacity|Total score|
+## 1.2 prioritize the identified design objectives.
+## priority among various objectives is set through a technique called pair-wise comparison chart(PCC)
+|Objectives|Portibility|semi-automated|Remotely control|Carrying capacity|Total score|
 |---------|------|-------------|----------------|-----------------|-----------|
 |Portibility|xxxx|0   |          0             |        0          |  0|
 |Semi-automated|  1| xxxx| 1           |   0    |        2            |
-|Remote controller|      1   |      0   |       xxxx    |0        |      1          |
+|Remotely control|      1   |      0   |       xxxx    |0        |      1          |
 |Carrying capacity|  1   |       1      |  1          |xxxx           |         3      |
 
 
 ## Rank the objectives in order of decreasing value of importance and the list is: 
 ### 1.Carrying capacity. 
 ### 2.semi-automated.
-### 3.Remote controller.
-### 4.portable with wheels.
+### 3.Remotely  control.
+### 4.portable.
 ###  Based on the information gathered through interaction with client,initial survey and completing phase 
 ## The problem definition is formulated as fallow:
 ## problem definition version 1.1:
@@ -84,9 +84,9 @@
 ### 2.Digging.
 ### 3.It carries and put offs the load.
 ### 4.It will sense the nearby object.
-### 5.It rotates 360 degree.
+### 5.It rotates 180 degree.
 ## Problem definitionversion 1.3
-### Design a excavation which has carrying capacity,should be semi-automated,controlled by remote and must be portable with wheels.It should cost 3000 rupees ,weigh about 2kg,dimensions should be 30*25 cm,should possess traced wheel for movement and should be ready within 2 months.The function of bot is digging,it will sense the near objects,forward and backward movement,carries and put offs the load,rotates 360 degree.
+### Design a excavation which has carrying capacity,should be semi-automated,controlled by remote and must be portable with wheels.It should cost 3000 rupees ,weigh about 2kg,dimensions should be 30*25 cm,should possess traced wheel for movement and should be ready within 2 months.The function of bot is digging,it will sense the near objects,forward and backward movement,carries and put offs the load,rotates 180 degree.
 
 
 
