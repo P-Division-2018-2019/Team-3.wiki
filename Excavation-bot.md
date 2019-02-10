@@ -90,5 +90,11 @@
 
 
 
-
+### Task 2.4:Complete the morphological chart by exploring the alternative means of achieving the functions.
+|function         |   Mean1     |   Mean2         |        Mean3     |          mean4           |
+|-----------------|-------------|-----------------|------------------|--------------------------|
+|1.Gather the sample|Mud bucket |  Rock bucket    |   Loader bucket  |   Trapezoidal bucket     |
+|2.speed shift  |Continuous track  | Compact track  | Wheel|       |
+|3.Arm movement|  cyclic | rotatory   |     |     |
+|4.Buzzer| Piezo buzzer |  Buzz around | Rectangular buzzer|    |
 
