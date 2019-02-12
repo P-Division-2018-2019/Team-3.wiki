@@ -97,3 +97,5 @@
 |3.Arm movement|  cyclic | rotatory   |     |     |
 |4.Buzzer| Piezo buzzer |  Buzz around | Rectangular buzzer|    |
 
+
+
