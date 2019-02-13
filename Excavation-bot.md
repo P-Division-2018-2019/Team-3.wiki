@@ -123,6 +123,8 @@ Design a excavation which has carrying capacity,should be semi-automated,control
 |3. Control signal| 3. Sound waves|
 
 
+## Black box representation
+![black box](https://user-images.githubusercontent.com/47190503/52692412-dc9fdc80-2f89-11e9-8cf2-ac90e70639ce.PNG)
 
 
 
