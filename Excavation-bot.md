@@ -91,7 +91,7 @@
 ## Task 2.2: List the input, output of the system and represent black box model
 |input       |output           |
 |-------------|-----------------|
-|1. source |     1. Heat energy  |
+|1.Dc source |     1. Heat energy  |
 |2. Material  |    2.  Dispense soil|
 |3. Control signal| 3. Sound waves|
 
