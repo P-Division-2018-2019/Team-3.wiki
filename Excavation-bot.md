@@ -95,6 +95,9 @@
 |2. Material  |    2.  Dispense soil|
 |3. Control signal| 3. Sound waves|
 
+## Black box representation
+![black box 1](https://user-images.githubusercontent.com/47190503/52698329-496ea300-2f99-11e9-83b4-ec14dab876ef.PNG)
+
 
 
 
