@@ -93,6 +93,9 @@
 ### 3.Convey the sample.
 ### 4.Dispensing the load.
 
+![new doc 2019-02-12 21 22 53_1](https://user-images.githubusercontent.com/46952076/52685608-6347c000-2f70-11e9-81f7-b5ef9b975dca.jpg)
+
+
 
           
 ### Task 2.4:Complete the morphological chart by exploring the alternative means of achieving the functions.
