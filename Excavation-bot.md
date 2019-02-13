@@ -87,6 +87,12 @@
 ### 5.It rotates 180 degree.
 ## Problem definitionversion 1.3
 ### Design a excavation which has carrying capacity,should be semi-automated,controlled by remote and must be portable with wheels.It should cost 3000 rupees ,weigh about 2kg,dimensions should be 30*25 cm,should possess traced wheel for movement and should be ready within 2 months.The function of bot is digging,it will sense the near objects,forward and backward movement,carries and put offs the load,rotates 180 degree.
+## Task 2.3:List the functions of the system.
+### 1.Forward and backward movement.
+### 2.Digging.
+### 3.Convey the sample.
+### 4.Dispensing the load.
+
 
           
 ### Task 2.4:Complete the morphological chart by exploring the alternative means of achieving the functions.
