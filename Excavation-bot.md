@@ -88,10 +88,6 @@
 ## Problem definitionversion 1.3
 ### Design a excavation which has carrying capacity,should be semi-automated,controlled by remote and must be portable with wheels.It should cost 3000 rupees ,weigh about 2kg,dimensions should be 30*25 cm,should possess traced wheel for movement and should be ready within 2 months.The function of bot is digging,it will sense the near objects,forward and backward movement,carries and put offs the load,rotates 180 degree.
 ## Template for conceptual design
-
-### problem definition
-Design a excavation which has carrying capacity,should be semi-automated,controlled by remote and must be portable with wheels.It should cost 3000 rupees ,weigh about 2kg,dimensions should be 30*25 cm,should possess traced wheel for movement and should be ready within 2 months.The function of bot is digging,it will sense the near objects,forward and backward movement,carries and put offs the load,rotates 180 degree.
-
 ## Task 2.2: List the input, output of the system and represent black box model
 |input       |output           |
 |-------------|-----------------|
