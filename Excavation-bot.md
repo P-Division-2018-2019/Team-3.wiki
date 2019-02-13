@@ -106,7 +106,7 @@
 ### 4.Dispensing the load.
 
 ![new doc 2019-02-12 21 22 53_1](https://user-images.githubusercontent.com/46952076/52685608-6347c000-2f70-11e9-81f7-b5ef9b975dca.jpg)
-2.3.2 write the glass box representation of the system in terms of functional blocks (requirements in the system with respect to user actions)
+## 2.3.2 write the glass box representation of the system in terms of functional blocks (requirements in the system with respect to user actions)
 ![new doc 2019-02-12 21 22 53_2](https://user-images.githubusercontent.com/46956130/52686005-dbfb4c00-2f71-11e9-9097-6b67b4fff02a.jpg)
 
 
