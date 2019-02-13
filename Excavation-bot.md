@@ -94,6 +94,8 @@
 ### 4.Dispensing the load.
 
 ![new doc 2019-02-12 21 22 53_1](https://user-images.githubusercontent.com/46952076/52685608-6347c000-2f70-11e9-81f7-b5ef9b975dca.jpg)
+![new doc 2019-02-12 21 22 53_2](https://user-images.githubusercontent.com/46956130/52686005-dbfb4c00-2f71-11e9-9097-6b67b4fff02a.jpg)
+
 
 
 
@@ -105,6 +107,7 @@
 |2.speed shift  |Continuous track  | Compact track  | Wheel|       |
 |3.Arm movement|  cyclic | rotatory   |     |     |
 |4.Buzzer| Piezo buzzer |  Buzz around | Rectangular buzzer|    |
+
 
 
 
