@@ -121,6 +121,6 @@
 |1.Gather the sample|Mud bucket |  Rock bucket    |   Loader bucket  |   Trapezoidal bucket     |
 |2.speed shift  |Continuous track  | Compact track  | Wheel|       |
 |3.Arm movement|  cyclic | rotatory   |     |     |
-|4.Buzzer| Piezo buzzer |  Buzz around | Rectangular buzzer|    |
+|4.User access| Bluethooth | Remote |       |    |
 
 
