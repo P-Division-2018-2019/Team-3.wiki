@@ -119,8 +119,8 @@
 |function         |   Mean1     |   Mean2         |        Mean3     |          mean4           |
 |-----------------|-------------|-----------------|------------------|--------------------------|
 |1.Gather the sample|Mud bucket |  Rock bucket    |   Loader bucket  |   Trapezoidal bucket     |
-|2.speed shift  |Continuous track  | Compact track  | Wheel|       |
-|3.Arm movement|  cyclic | rotatory   |     |     |
-|4.User access| Bluethooth | Remote |       |    |
+|2.Movement  | Compact track | Continuous track | Wheel |    |
+|3.Arm movement|  Hydraulic system | Input with link  | Gear |
+|4.User access| Bluethooth | Remote |  cable     |    |
 
 
