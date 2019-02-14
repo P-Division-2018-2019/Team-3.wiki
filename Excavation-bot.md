@@ -91,12 +91,12 @@
 ## Task 2.2: List the input, output of the system and represent black box model
 |input       |output           |
 |-------------|-----------------|
-|1.Dc source |     1. Heat energy  |
-|2. Material  |    2.  Dispense soil|
-|3. Control signal| 3. Sound waves|
+|1. Power source |     1. Mechanical energy  |
+|2. Soil  |    2.  Loaded soil|
+|3. Data (Control signal)| 3. Buzzer|
 
 ## Black box representation
-![black box 1](https://user-images.githubusercontent.com/47190503/52698329-496ea300-2f99-11e9-83b4-ec14dab876ef.PNG)
+
 
 
 
