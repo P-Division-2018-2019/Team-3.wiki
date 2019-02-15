@@ -93,11 +93,10 @@
 |-------------|-----------------|
 |1. Power source |     1. Mechanical energy  |
 |2. Soil  |    2.  Loaded soil|
-|3. Data (Control signal)| 3. Buzzer|
+|3. Data (Control signal)| 3. Notification|
 
 ## Black box representation
 
-![black box 3](https://user-images.githubusercontent.com/47190503/52803485-2aab0200-30a8-11e9-8c15-ad6015d85d04.PNG)
 
 
 
