@@ -108,7 +108,7 @@
 ### 2.Digging.
 ### 3.Convey the sample.
 ### 4.Dispensing the load.
-![tree1](https://user-images.githubusercontent.com/46952076/52833914-2bbe4c80-3105-11e9-93a1-1b69700acecd.PNG)
+![tree2](https://user-images.githubusercontent.com/46952076/52834123-30373500-3106-11e9-8cee-3a3034c6f990.PNG)
 
 
 ## 2.3.2 write the glass box representation of the system in terms of functional blocks (requirements in the system with respect to user actions)
