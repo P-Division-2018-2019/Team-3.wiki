@@ -93,9 +93,11 @@
 |-------------|-----------------|
 |1. Power source |     1. Mechanical energy  |
 |2. Soil  |    2.  Loaded soil|
-|3. Data (Control signal)| 3. Notification|
-
+|3. Data (Control signal)| 3. Notification |
 ## Black box representation
+![black box4](https://user-images.githubusercontent.com/47190503/52833675-ee0cf400-3103-11e9-8a83-026dc88c2c3a.PNG)
+
+
 
 
 
