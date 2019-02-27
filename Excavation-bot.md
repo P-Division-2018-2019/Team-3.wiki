@@ -130,6 +130,7 @@
 ## Conceptual Design
 
 ### Design idea 3
+![]( ![whatsapp image 2019-02-27 at 10 30 13 pm](https://user-images.githubusercontent.com/46956676/53515191-72417d00-3aef-11e9-9299-e5fb9177cab8.jpeg))
 ### A bucket wheel excavator is proposed,which has the capability of continuous excavation.The bucket wheel excavator is relatively simple,compared to hydraulic excavator.The power management is important factor in this design.
 ### It also has the advantage that excavation force are principally horizontal rather than vertical,which minimize the need for excavator mass.It is mainly based on internal conveyor mechanism.Where prototype is continuing on the details of transfer of material from the wheel to an internal conveyor mechanism.
 
