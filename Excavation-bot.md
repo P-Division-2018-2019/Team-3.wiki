@@ -169,6 +169,6 @@
 |3.|Semi-automated    |  6    |We are using belt conveyor mechanism.Which will helpful for inclination.|
 |3.|Remotely control  |  4    |To vary inclination of boom remotely control is more suitable.|
 |4.|Carrying  capacity|  9    |In this prototype using the hydraulic mechanism which has a very torque.which can carry high load.|
-|4.|Portability       |  7    |
-|4.|Semi-automated    |  0   |
-|4.|Remotely control  |  -4   |
+|4.|Portability       |  7    |Here we are using wheel for movement which is helpful for forward and forward and backward movement.|
+|4.|Semi-automated    |  0   |In this prototype it is restricted to only one direction.|
+|4.|Remotely control  |  -4   |Which is not suitable control by remote here we using hydraulic mechanism.|
