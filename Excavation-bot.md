@@ -191,7 +191,7 @@
 |special interaction|wrong  |wrong |right |
 
 
-|---------------------------------------------|
+
 |energy flows between speed shift and notification
 in data interaction signal flows from speed shift to carrying the sample and notification
 there is special interaction between speed shift and notification|
