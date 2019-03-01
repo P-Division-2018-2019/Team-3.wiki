@@ -213,7 +213,7 @@
 
 ## sub system 4 
  
- |         |             |sub system 1|   sub system 2| sub system 3|
+ |              |sub system 1|   sub system 2| sub system 3|
 |-------------|------------|-------------|-----------|
 |energy interaction | |||
 |data interaction ||||
