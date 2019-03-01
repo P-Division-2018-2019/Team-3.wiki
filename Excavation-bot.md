@@ -173,3 +173,51 @@
 |4.|Portability       |  7    |Here we are using wheel for movement which is helpful for forward and forward and backward movement.|
 |4.|Semi-automated    |  0   |In this prototype it is restricted to only one direction.|
 |4.|Remotely control  |  -4   |Which is not suitable control by remote here we using hydraulic mechanism.|
+
+## Identify sub functions 
+|Sl.NO |sub system name|
+|-------|-------------|
+|1.     |movement|
+|2.|     carrying capacity|
+|3.|      Gathering the sample|
+|4.|    notification|
+
+## sub system 1
+|             |sub system 2|sub system 3|sub system 4|
+|-------------|-------------|--------|--------------|
+|energy interaction|wrong| wrong |  right|
+|data interaction|right |wrong|right|
+|material interaction|wrong|wrong |wrong|
+|special interaction|wrong  |wrong |right |
+
+
+
+## sub system 2
+|             |sub system 1|   sub system 3| sub system 4|
+|-------------|------------|-------------|-----------|
+|energy interaction |wrong |right |wrong |
+|data interaction |right |wrong |wrong |
+|material interaction |wrong |right |wrong |
+|special interaction |wrong |right |wrong|
+
+
+
+## sub system 3
+|              |sub system 1|   sub system 2| sub system 4|
+|-------------|------------|-------------|-----------|
+|energy interaction |    |          |            |
+|data interaction || | |
+|material interaction || | |
+|special interaction | | ||
+
+
+## sub system 4 
+ 
+ |         |             |sub system 1|   sub system 2| sub system 3|
+|-------------|------------|-------------|-----------|
+|energy interaction | |||
+|data interaction ||||
+|material interaction ||||
+|special interaction ||||
+
+
