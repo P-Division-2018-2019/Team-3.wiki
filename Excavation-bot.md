@@ -85,7 +85,7 @@
 ### 3.It carries and put offs the load.
 ### 4.It will sense the nearby object.
 ### 5.It rotates 180 degree.
-## Problem definitionversion 1.3
+## Problem definition version 1.3
 ### Design a excavation which has carrying capacity,should be semi-automated,controlled by remote and must be portable with wheels.It should cost 3000 rupees ,weigh about 2kg,dimensions should be 30*25 cm,should possess traced wheel for movement and should be ready within 2 months.The function of bot is digging,it will sense the near objects,forward and backward movement,carries and put offs the load,rotates 180 degree.
 ## Template for conceptual design
 ## Task 2.2: List the input, output of the system and represent black box model
@@ -135,7 +135,7 @@
 ### It also has the advantage that excavation force are principally horizontal rather than vertical,which minimize the need for excavator mass.It is mainly based on internal conveyor mechanism.Where prototype is continuing on the details of transfer of material from the wheel to an internal conveyor mechanism.
 
 
-
+### Assign weightage for the stated objectives.
 |Objective  |   Weightage  |
 |-----------|--------------|
 |Carrying  capacity|  9    |
@@ -154,7 +154,7 @@
 |+ score |   ---    | 0 |  15   | 35  | 16  |
 |- score |  ---     | 0 |  0    | 0   | 4   |
 |Total |   ---      | 0 | 15    |  35  |  12 |
-
+### Justifications:
 |Design idea no  | Objective  | Score given |   Justification    |
 |---------------|-------------|-------------|---------------------|
 | 1.| Carrying  capacity| Datum   | ------|
@@ -173,6 +173,9 @@
 |4.|Portability       |  7    |Here we are using wheel for movement which is helpful for forward and forward and backward movement.|
 |4.|Semi-automated    |  0   |In this prototype it is restricted to only one direction.|
 |4.|Remotely control  |  -4   |Which is not suitable control by remote here we using hydraulic mechanism.|
+
+## Selected design
+### Design 3 is selected design because capability of continuous excavation.So we will use storage container.The may range from 5000 to 6000Rs. And prototype is based on internal conveyor mechanism. It also has the advantage that excavation force are principally horizontal rather than vertical,which minimize the need for excavator mass.
 
 ## Identify sub functions 
 |Sl.NO |sub system name|
