@@ -191,7 +191,7 @@
 |energy interaction|wrong| wrong |  right|
 |data interaction|right |wrong|right|
 |material interaction|wrong|wrong |wrong|
-|special interaction|wrong  |wrong |right |
+|spacial interaction|wrong  |wrong |right |
 
 
 
@@ -207,26 +207,26 @@ there is special interaction between speed shift and notification|
 |energy interaction |wrong |right |wrong |
 |data interaction |right |wrong |wrong |
 |material interaction |wrong |right |wrong |
-|special interaction |wrong |right |wrong|
+|spacial interaction |wrong |right |wrong|
 
 
 
 ## sub system 3
 |              |sub system 1|   sub system 2| sub system 4|
 |-------------|------------|-------------|-----------|
-|energy interaction |    |          |            |
-|data interaction || | |
-|material interaction || | |
-|special interaction | | ||
+|energy interaction |right  |right |wrong            |
+|data interaction |right| right|wrong |
+|material interaction |wrong|right |wrong |
+|spacial interaction |wrong |right |wrong|
 
 
 ## sub system 4 
  
  |              |sub system 1|   sub system 2| sub system 3|
 |-------------|------------|-------------|-----------|
-|energy interaction | |||
-|data interaction ||||
-|material interaction ||||
-|special interaction ||||
+|energy interaction | right|wrong|wrong|
+|data interaction |right|wrong|right|
+|material interaction |wrong|wrong|wrong|
+|spacial interaction |right|wrong|wrong|
 
 
