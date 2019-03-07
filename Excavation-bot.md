@@ -209,6 +209,8 @@ there is special interaction between speed shift and notification|
 |material interaction |wrong |right |wrong |
 |spacial interaction |wrong |right |wrong|
 
+|After movement the energy flow through gather the sample. The data flow through carrying in the sample and notification. arm movement is constraint of carrying the sample|
+
 
 
 ## sub system 3
@@ -218,6 +220,8 @@ there is special interaction between speed shift and notification|
 |data interaction |right| right|wrong |
 |material interaction |wrong|right |wrong |
 |spacial interaction |wrong |right |wrong|
+
+|energy flow after carrying the sample through seed shift and arm movement. data flow between speed shift and arm movement. material interaction between arm movement and carrying the sample. spacial interaction betwwen the carrying the sample and gather the sample|
 
 
 ## sub system 4 
@@ -229,4 +233,4 @@ there is special interaction between speed shift and notification|
 |material interaction |wrong|wrong|wrong|
 |spacial interaction |right|wrong|wrong|
 
-
+|energy flow between notification and speed shift.data flow between 1 and 3 after complete the task.the notification is constraint of speed shift|
