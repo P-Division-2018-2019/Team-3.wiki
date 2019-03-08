@@ -234,3 +234,4 @@ there is special interaction between speed shift and notification|
 |spacial interaction |right|wrong|wrong|
 
 |energy flow between notification and speed shift.data flow between 1 and 3 after complete the task.the notification is constraint of speed shift|
+## Functional tree vs Component hierarchy
