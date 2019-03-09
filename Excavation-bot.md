@@ -1,3 +1,4 @@
+
 ## Gathering pertinent information
 ### The Excavation bot project proposes to develop a platforms suitable for undertaking scientific exploration in different environment.Excavation is process of removing soil,digging out and loading it.The bot is also controlled by the versatile,open source arduino microprocesser and carry half kilogram of payload.Bot keep running on the battery therefore power management is a important factor.There are two types of machines in general,rotatory and cyclic.The work here is intended for automation of cyclic excavating machine.
 ![](http://www.q-bot.co/img/technology/spraybot.png)
@@ -237,6 +238,8 @@ there is special interaction between speed shift and notification|
 
 |energy flow between notification and speed shift.data flow between 1 and 3 after complete the task.the notification is constraint of speed shift|
 ## Functional tree vs Component hierarchy
+![function](https://user-images.githubusercontent.com/46952076/54063001-a45d8800-422f-11e9-883b-e9d4735f5a0a.PNG)
+                                         
 
 ![compponent](https://user-images.githubusercontent.com/46956130/54038845-83714480-41e7-11e9-8492-6e2b57f27010.PNG)
 
