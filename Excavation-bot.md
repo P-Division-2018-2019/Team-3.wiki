@@ -130,6 +130,11 @@
 
 ## Conceptual Design
 
+### Design idea 2
+![IMG_20190309_061622](https://user-images.githubusercontent.com/46952076/54063654-e1c41480-4233-11e9-81f9-62876c03a0d7.jpg)
+## Compact track loaders have high-flotation rubber track to work in poor underfoot conditions on sensitive surfaces.compact track have rollers and driving sprockets.The arm is hydraulic.The boom is connected to loader bucket which dig the soil more efficiently.Robotic arm have built-in pressure sensors that indicates how  hard the robot is carrying the load.IR sensor  is attached to sense the obstacles.DC motor,battery, stepper motor are used to built this compact excavator bot. 
+
+
 ### Design idea 3
 ![]( ![whatsapp image 2019-02-27 at 10 30 13 pm](https://user-images.githubusercontent.com/46956676/53515191-72417d00-3aef-11e9-9299-e5fb9177cab8.jpeg))
 ### A bucket wheel excavator is proposed,which has the capability of continuous excavation.The bucket wheel excavator is relatively simple,compared to hydraulic excavator.The power management is important factor in this design.
