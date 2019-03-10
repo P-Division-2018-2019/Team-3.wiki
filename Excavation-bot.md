@@ -133,7 +133,7 @@
 ## Design idea 1
 ![WhatsApp Image 2019-03-10 at 9 06 15 PM](https://user-images.githubusercontent.com/47190503/54087393-720b7200-4378-11e9-89ab-fbb9becf2ff1.jpeg)
 
-This prototype consist of digging bucket, 2 DC bucket, 1 servo motor and mainly hydraulic mechanism which is used in linkage parts IR sensor, buzzer nuts and screw shaft, LED light the uses of the parts is digging bucket is used for digging the mud with help of teeth which are present at front of bucket and the mud will temporarily store in bucket and 2 DC motor to rotate the wheel for movement of bot and servo motor helps for 180 rotation. hydraulic mechanism is for movement of arms and buzzers are used for notification after completion of work and IR sensor is for sense the objects which are in front of our excavation bot.
+### This prototype consist of digging bucket, 2 DC bucket, 1 servo motor and mainly hydraulic mechanism which is used in linkage parts IR sensor, buzzer nuts and screw shaft, LED light the uses of the parts is digging bucket is used for digging the mud with help of teeth which are present at front of bucket and the mud will temporarily store in bucket and 2 DC motor to rotate the wheel for movement of bot and servo motor helps for 180 rotation. hydraulic mechanism is for movement of arms and buzzers are used for notification after completion of work and IR sensor is for sense the objects which are in front of our excavation bot.
 
 ### Design idea 2
 ![IMG_20190309_061622](https://user-images.githubusercontent.com/46952076/54063654-e1c41480-4233-11e9-81f9-62876c03a0d7.jpg)
