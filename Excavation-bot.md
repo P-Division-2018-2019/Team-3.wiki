@@ -143,7 +143,7 @@
 ### Design idea 3
 ![]( ![whatsapp image 2019-02-27 at 10 30 13 pm](https://user-images.githubusercontent.com/46956676/53515191-72417d00-3aef-11e9-9299-e5fb9177cab8.jpeg))
 ### A bucket wheel excavator is proposed,which has the capability of continuous excavation.The bucket wheel excavator is relatively simple,compared to hydraulic excavator.The power management is important factor in this design.
-### It also has the advantage that excavation force are principally horizontal rather than vertical,which minimize the need for excavator mass.It is mainly based on internal conveyor mechanism.Where prototype is continuing on the details of transfer of material from the wheel to an internal conveyor mechanism.
+### It also has the advantage that excavation force are principally horizontal rather than vertical,which minimize the need for excavator mass.It is mainly based on passage.Where prototype is continuing on the details of transfer of material from the wheel to an internal conveyor mechanism.
 # Design idea 4
  ## This prototype fully based on hydraulic mechanism that is,this part enables them to move on ground.This part holds component such as a drivers seal, an engine and so on.. However a hydraulic excavator moves by changing the force from the engine into hydraulic power.Here we are going to use digger bucket, Sensor(IR) toy servo motor , nuts and screw shaft, high rpm servo motor , led light , DC motor. Digger bucket which is helpful for digging and carrying a load IR sensor which is for notification purpose. And buzzer will be fixed which also for notification and this should be cost for 5000-6000 rupees.
 
@@ -151,7 +151,7 @@
 ### Assign weightage for the stated objectives.
 |Objective  |   Weightage  |
 |-----------|--------------|
-|Carrying  capacity|  9    |
+|Storage unit|  9    |
 |Portability       |  7    |
 |Semi-automated    |  6    |
 |Remotely control  |  4    |
@@ -160,7 +160,7 @@
 
 |Objective  |   Weightage  |Design Idea 1 | Design Idea 2 | Design Idea 3 | Design Idea 4 |
 |-----------|--------------|--------------|---------------|---------------|---------------|
-|Carrying  capacity|  9    |  Datum       |  +   |++|+|
+|Storage unit|  9    |  Datum       |  +   |++|+|
 |Portability       |  7    |  Datum       |  0   |+ |+|
 |Semi-automated    |  6    |  Datum       |  +   |+ |0|
 |Remotely control  |  4    |  Datum       |  0   |+ |-|
@@ -170,19 +170,19 @@
 ### Justifications:
 |Design idea no  | Objective  | Score given |   Justification    |
 |---------------|-------------|-------------|---------------------|
-| 1.| Carrying  capacity| Datum   | ------|
+| 1.| storage unit| Datum   | ------|
 |1. |Portability       |  Datum   | ------|
 |1.|Semi-automated    |  Datum    | ------|
 |1.|Remotely control  |  Datum    | ------|
-|2.|Carrying  capacity|  9    |In this prototype we will using rock bucket which has sharp edged.|
+|2.|Storage unit|  9    |In this prototype we will using rock bucket which has sharp edged.|
 |2.|Portability       |  0    |The continuous track is used for movement which is not suitable for muddy area.|
 |2.|Semi-automated    |  6   |360 degree rotation is mainly based on the semi-automated.|
 |2.|Remotely control  |  0    |Here we are using hydraulic mechanism which is bit difficult  to control.|
-|3.|Carrying  capacity|  18   |In this prototype here we are using wheel bucket which has a capability of continuous excavation.We will use storage container.|
+|3.|Storage unit|  18   |In this prototype here we are using wheel bucket which has a capability of continuous excavation.We will use storage container.|
 |3.|Portability       |  7    |Here we are using wheels for movement which is helpful for forward and backward movement.|
 |3.|Semi-automated    |  6    |We are using belt conveyor mechanism.Which will helpful for inclination.|
 |3.|Remotely control  |  4    |To vary inclination of boom remotely control is more suitable.|
-|4.|Carrying  capacity|  9    |In this prototype using the hydraulic mechanism which has a very torque.which can carry high load.|
+|4.|Storage unit|  9    |In this prototype using the hydraulic mechanism which has a very torque.which can carry high load.|
 |4.|Portability       |  7    |Here we are using wheel for movement which is helpful for forward and forward and backward movement.|
 |4.|Semi-automated    |  0   |In this prototype it is restricted to only one direction.|
 |4.|Remotely control  |  -4   |Which is not suitable control by remote here we using hydraulic mechanism.|
