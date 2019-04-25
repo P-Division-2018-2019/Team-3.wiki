@@ -201,10 +201,10 @@
 ## sub system 1
 |             |sub system 2|sub system 3|sub system 4|
 |-------------|-------------|--------|--------------|
-|energy interaction|wrong| wrong |  right|
-|data interaction|right |wrong|right|
-|material interaction|wrong|wrong |wrong|
-|spacial interaction|wrong  |wrong |right |
+|energy interaction|0| 0 | 1|
+|data interaction|1 |0|1|
+|material interaction|0|0 |0|
+|spacial interaction|0 |0 |1 |
 
 
 
@@ -217,10 +217,10 @@ there is special interaction between speed shift and notification|
 ## sub system 2
 |             |sub system 1|   sub system 3| sub system 4|
 |-------------|------------|-------------|-----------|
-|energy interaction |wrong |right |wrong |
-|data interaction |right |wrong |wrong |
-|material interaction |wrong |right |wrong |
-|spacial interaction |wrong |right |wrong|
+|energy interaction |0 |1 |1 |
+|data interaction |1 |0 |0 |
+|material interaction |0 |1 |0 |
+|spacial interaction |0 |1 |0|
 
 |After movement the energy flow through gather the sample. The data flow through carrying in the sample and notification. arm movement is constraint of carrying the sample|
 
@@ -229,10 +229,10 @@ there is special interaction between speed shift and notification|
 ## sub system 3
 |              |sub system 1|   sub system 2| sub system 4|
 |-------------|------------|-------------|-----------|
-|energy interaction |right  |right |wrong            |
-|data interaction |right| right|wrong |
-|material interaction |wrong|right |wrong |
-|spacial interaction |wrong |right |wrong|
+|energy interaction |1  |1 |0            |
+|data interaction |1| 1|0 |
+|material interaction |0|1 |0 |
+|spacial interaction |0 |1 |0|
 
 |energy flow after carrying the sample through seed shift and arm movement. data flow between speed shift and arm movement. material interaction between arm movement and carrying the sample. spacial interaction betwwen the carrying the sample and gather the sample|
 
@@ -241,10 +241,10 @@ there is special interaction between speed shift and notification|
  
  |              |sub system 1|   sub system 2| sub system 3|
 |-------------|------------|-------------|-----------|
-|energy interaction | right|wrong|wrong|
-|data interaction |right|wrong|right|
-|material interaction |wrong|wrong|wrong|
-|spacial interaction |right|wrong|wrong|
+|energy interaction | 1|0|0|
+|data interaction |1|0| 1|
+|material interaction |0| 0| 0|
+|spacial interaction |1|0|0|
 
 |energy flow between notification and speed shift.data flow between 1 and 3 after complete the task.the notification is constraint of speed shift|
 ## Functional tree vs Component hierarchy
