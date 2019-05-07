@@ -281,6 +281,7 @@ there is special interaction between speed shift and notification|
 ![passage movement](https://user-images.githubusercontent.com/46956130/57295189-9a4cee00-70e7-11e9-8e3a-03fc551d8010.PNG)
 
 ## Bill of materials
+![BOM SS3](https://user-images.githubusercontent.com/47190503/57315205-bf098b80-7110-11e9-9b54-a3abf3e661ff.PNG)
 
 
 ## Subsystem 4
