@@ -113,6 +113,7 @@
 
 ## 2.3.2 write the glass box representation of the system in terms of functional blocks (requirements in the system with respect to user actions)
 
+![function tree](https://user-images.githubusercontent.com/47190503/57286435-d7f34c00-70d2-11e9-8db3-825f3dcdbe5d.PNG)
 
 
 
