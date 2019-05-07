@@ -153,7 +153,7 @@
 |Storage unit|  9    |
 |Portability       |  7    |
 |Semi-automated    |  6    |
-|Remotely control  |  4    |
+|bluetooth control  |  4    |
 
  ### PUGH Chat
 
@@ -162,7 +162,7 @@
 |Storage unit|  9    |  Datum       |  +   |++|+|
 |Portability       |  7    |  Datum       |  0   |+ |+|
 |Semi-automated    |  6    |  Datum       |  +   |+ |0|
-|Remotely control  |  4    |  Datum       |  0   |+ |-|
+|bluetooth control  |  4    |  Datum       |  0   |+ |-|
 |+ score |   ---    | 0 |  15   | 35  | 16  |
 |- score |  ---     | 0 |  0    | 0   | 4   |
 |Total |   ---      | 0 | 15    |  35  |  12 |
@@ -172,22 +172,22 @@
 | 1.| storage unit| Datum   | ------|
 |1. |Portability       |  Datum   | ------|
 |1.|Semi-automated    |  Datum    | ------|
-|1.|Remotely control  |  Datum    | ------|
+|1.|bluetooth control  |  Datum    | ------|
 |2.|Storage unit|  9    |In this prototype we will using rock bucket which has sharp edged.|
 |2.|Portability       |  0    |The continuous track is used for movement which is not suitable for muddy area.|
 |2.|Semi-automated    |  6   |360 degree rotation is mainly based on the semi-automated.|
-|2.|Remotely control  |  0    |Here we are using hydraulic mechanism which is bit difficult  to control.|
+|2.|bluetooth control  |  0    |Here we are using hydraulic mechanism which is bit difficult  to control.|
 |3.|Storage unit|  18   |In this prototype here we are using wheel bucket which has a capability of continuous excavation.We will use storage container.|
 |3.|Portability       |  7    |Here we are using wheels for movement which is helpful for forward and backward movement.|
 |3.|Semi-automated    |  6    |We are using belt conveyor mechanism.Which will helpful for inclination.|
-|3.|Remotely control  |  4    |To vary inclination of boom remotely control is more suitable.|
+|3.|bluetooth control  |  4    |To vary inclination of boom remotely control is more suitable.|
 |4.|Storage unit|  9    |In this prototype using the hydraulic mechanism which has a very torque.which can carry high load.|
 |4.|Portability       |  7    |Here we are using wheel for movement which is helpful for forward and forward and backward movement.|
 |4.|Semi-automated    |  0   |In this prototype it is restricted to only one direction.|
-|4.|Remotely control  |  -4   |Which is not suitable control by remote here we using hydraulic mechanism.|
+|4.|bluetooth control  |  -4   |Which is not suitable control by remote here we using hydraulic mechanism.|
 
 ## Selected design
-### Design 3 is selected design because capability of continuous excavation.So we will use storage container.The may range from 5000 to 6000Rs. And prototype is based on internal conveyor mechanism. It also has the advantage that excavation force are principally horizontal rather than vertical,which minimize the need for excavator mass.
+### Design 3 is selected design because capability of continuous excavation.So we will use storage container.The may range from 5000 to 6000Rs. It also has the advantage that excavation force are principally horizontal rather than vertical,which minimize the need for excavator mass.
 
 ## Identify sub functions 
 |Sl.NO |sub system name|
