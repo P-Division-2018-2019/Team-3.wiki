@@ -323,4 +323,4 @@ Fabrication plan:
 sprint 4:
 sub system name :storage unit
 Fabrication plan:
-
+![fab 4](https://user-images.githubusercontent.com/47190503/57326282-c5f0c800-7129-11e9-92ac-ca1ad7e1c737.PNG)
