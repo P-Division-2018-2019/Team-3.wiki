@@ -274,4 +274,9 @@ there is special interaction between speed shift and notification|
 ## Subsystem 4
 ![subsystem 4](https://user-images.githubusercontent.com/47190503/57293233-b188dd00-70e1-11e9-98d0-ebbc3286cb81.PNG)
 
+#  flow chart of sub systems
+
+## subsystem 1
+![movement](https://user-images.githubusercontent.com/46956130/57294872-a5ebe500-70e6-11e9-90dc-6c71973c97db.PNG)
+
 
