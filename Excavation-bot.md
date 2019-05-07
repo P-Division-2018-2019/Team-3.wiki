@@ -254,7 +254,7 @@ there is special interaction between speed shift and notification|
 
 
 
-
+# 1.Virtual implementation
 ## Subsystem 1 : MOVEMENT
 ![subsystem 3](https://user-images.githubusercontent.com/47190503/57291674-7edce580-70dd-11e9-8a4b-b3283001bbe3.PNG)
 ## circuit diagram
@@ -290,6 +290,7 @@ there is special interaction between speed shift and notification|
 ## Bill of materials
 ![BOM SS4](https://user-images.githubusercontent.com/47190503/57315277-e19ba480-7110-11e9-9ce5-f5e53bc63bd1.PNG)
 
+# 2.virtual integration
 ## Entire System                                        
 ![final design](https://user-images.githubusercontent.com/47190503/57289886-e133e700-70d9-11e9-852e-dc80b3cab860.PNG)
 ## Circuit Diagram
