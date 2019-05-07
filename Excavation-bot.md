@@ -289,6 +289,7 @@ there is special interaction between speed shift and notification|
 ## storage unit
 
 ## Bill of materials
+![BOM SS4](https://user-images.githubusercontent.com/47190503/57315277-e19ba480-7110-11e9-9ce5-f5e53bc63bd1.PNG)
 
 
 
