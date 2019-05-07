@@ -260,6 +260,7 @@ there is special interaction between speed shift and notification|
 ![subsystem 3](https://user-images.githubusercontent.com/47190503/57291674-7edce580-70dd-11e9-8a4b-b3283001bbe3.PNG)
 ## circuit diagram
 ![movement](https://user-images.githubusercontent.com/47190503/57294144-573d4b80-70e4-11e9-931b-15f71f03a390.PNG)
+## flow chart of the subsystem 1:
 ![movement](https://user-images.githubusercontent.com/46956130/57294872-a5ebe500-70e6-11e9-90dc-6c71973c97db.PNG)
 
 
@@ -267,14 +268,17 @@ there is special interaction between speed shift and notification|
 ![subsystem 2](https://user-images.githubusercontent.com/47190503/57290992-2bb66300-70dc-11e9-96bc-9dfc2731bebd.PNG)
 ## circuit diagram
 ![Capture](https://user-images.githubusercontent.com/47190503/57294456-5f49bb00-70e5-11e9-9641-5c059a95d2ba.PNG)
+## flow chart of the subsystem 2:
 ![digging image](https://user-images.githubusercontent.com/46956130/57295092-50fc9e80-70e7-11e9-80c6-2e5586a4471c.PNG)
 
 ##  Subsystem 3
 ![passage1](https://user-images.githubusercontent.com/47190503/57290479-1d1b7c00-70db-11e9-98d8-e6c69d2aed0f.PNG)
-![passage movement](https://user-images.githubusercontent.com/46956130/57295189-9a4cee00-70e7-11e9-8e3a-03fc551d8010.PNG)
-
 ## circuit diagram
 ![Capture](https://user-images.githubusercontent.com/47190503/57294587-c0718e80-70e5-11e9-928f-1b17819ab9d4.PNG)
+## flow chart of sub system 3:
+![passage movement](https://user-images.githubusercontent.com/46956130/57295189-9a4cee00-70e7-11e9-8e3a-03fc551d8010.PNG)
+
+
 
 ## Subsystem 4
 ![subsystem 4](https://user-images.githubusercontent.com/47190503/57293233-b188dd00-70e1-11e9-98d0-ebbc3286cb81.PNG)
