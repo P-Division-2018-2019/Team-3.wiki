@@ -322,8 +322,8 @@ Interaction aspect detail:
 |spacial interaction|0 |0 |1 |
 Program:
 ![m1](https://user-images.githubusercontent.com/46956676/57329371-46ff8d80-7131-11e9-830a-69a3490108a9.PNG)
-
-
+![m2](https://user-images.githubusercontent.com/46956676/57329500-862dde80-7131-11e9-95db-76751d0cd3e3.PNG)
+![m3](https://user-images.githubusercontent.com/46956676/57329557-a1005300-7131-11e9-80df-a0490e9a1b93.PNG)
 
 sprint 2:
 sub system name: DIGGING
@@ -336,7 +336,8 @@ Interaction aspect detail:
 |data interaction |1 |0 |0 |
 |material interaction |0 |1 |0 |
 |spacial interaction |0 |1 |0|
-
+Program:
+![222digging](https://user-images.githubusercontent.com/46956676/57329597-b83f4080-7131-11e9-98ea-d67613a77852.PNG)
 
 sprint 3:
 sub system name: Gather the sample
@@ -349,7 +350,8 @@ Interaction aspect detail:
 |data interaction |1| 1|0 |
 |material interaction |0|1 |0 |
 |spacial interaction |0 |1 |0|
-
+Program:
+![333 carry1](https://user-images.githubusercontent.com/46956676/57329640-d5740f00-7131-11e9-9287-f1fbfd6b3344.PNG)
 
 sprint 4:
 sub system name :storage unit
