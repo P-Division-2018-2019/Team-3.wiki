@@ -295,6 +295,8 @@ there is special interaction between speed shift and notification|
 ## Circuit Diagram
 ![overall](https://user-images.githubusercontent.com/47190503/57316055-92567380-7112-11e9-9f87-768620711d01.PNG)
 ## Bill of materials
+![BOM](https://user-images.githubusercontent.com/47190503/57320080-b66a8280-711b-11e9-816a-d4539c2dc53c.PNG)
+
 
 
 
