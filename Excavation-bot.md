@@ -256,7 +256,7 @@ there is special interaction between speed shift and notification|
 
 # 3D model and the flow chat of vertual impementation                                        
 ![final design](https://user-images.githubusercontent.com/47190503/57289886-e133e700-70d9-11e9-852e-dc80b3cab860.PNG)
-## Subsystem 1 :## MOVEMENT
+## Subsystem 1 : MOVEMENT
 ![subsystem 3](https://user-images.githubusercontent.com/47190503/57291674-7edce580-70dd-11e9-8a4b-b3283001bbe3.PNG)
 ## circuit diagram
 ![movement](https://user-images.githubusercontent.com/47190503/57294144-573d4b80-70e4-11e9-931b-15f71f03a390.PNG)
