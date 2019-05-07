@@ -70,7 +70,7 @@
 ###  Based on the information gathered through interaction with client,initial survey and completing phase 
 ## The problem definition is formulated as fallow:
 ## problem definition version 1.1:
-### Design a excavation bot which has carrying capacity,should be semi automated,controlled by bluetooth must be portables with wheels. 
+### Design a excavation bot which has carrying capacity,should be semi automated,controlled by Bluetooth, must be portables with wheels. 
 ## 1.3 Identify constraints:
 ### 1.The cost should be 3000 rupees.
 ### 2.The weight of bot should not exceed 2 kg.
@@ -78,7 +78,7 @@
 ### 4.Movement of the bot should be through wheels.
 ### 5.It should carry up to 500 grams.
 ## Problem definition version 1.2:
-### Design a excavation bot which has carrying capacity,semi-automated,controlled by remote and must be portable by wheels.It should cost 3000 rupees, weigh about 2 kg,dimensions should be 30*25 cm ,should possess the tracked wheels for movement.  
+### Design a excavation bot which has carrying capacity, should be semi-automated,controlled by remote and must be portable by wheels.It should cost 3000 rupees, weigh about 2 kg,dimensions should be 30*25 cm ,should possess the tracked wheels for movement.  
 ## 1.3 Establish functions:
 ### 1.Forward and backward movement.
 ### 2.Digging.
