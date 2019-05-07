@@ -254,8 +254,7 @@ there is special interaction between speed shift and notification|
 
 
 
-# 3D model and the flow chat of vertual impementation                                        
-![final design](https://user-images.githubusercontent.com/47190503/57289886-e133e700-70d9-11e9-852e-dc80b3cab860.PNG)
+
 ## Subsystem 1 : MOVEMENT
 ![subsystem 3](https://user-images.githubusercontent.com/47190503/57291674-7edce580-70dd-11e9-8a4b-b3283001bbe3.PNG)
 ## circuit diagram
@@ -264,7 +263,7 @@ there is special interaction between speed shift and notification|
 ![movement 1](https://user-images.githubusercontent.com/46956130/57296563-e9485280-70ea-11e9-94ad-39957e054f42.PNG)
 ## Bill of materials
 ![BOM SS1](https://user-images.githubusercontent.com/47190503/57314717-da27cb80-710f-11e9-9cc2-b4738c46cf47.PNG)
-## Subsystem 2
+## Subsystem 2 :DIGGING
 ![subsystem 2](https://user-images.githubusercontent.com/47190503/57290992-2bb66300-70dc-11e9-96bc-9dfc2731bebd.PNG)
 ## circuit diagram
 ![Capture](https://user-images.githubusercontent.com/47190503/57294456-5f49bb00-70e5-11e9-9641-5c059a95d2ba.PNG)
@@ -273,7 +272,7 @@ there is special interaction between speed shift and notification|
 ## Bill of materials
 ![BOM SS2](https://user-images.githubusercontent.com/47190503/57315014-54585000-7110-11e9-85f8-2c1dd686223d.PNG)
 
-##  Subsystem 3
+##  Subsystem 3 :GATHER THE SAMPLE
 ![passage1](https://user-images.githubusercontent.com/47190503/57290479-1d1b7c00-70db-11e9-98d8-e6c69d2aed0f.PNG)
 ## circuit diagram
 ![Capture](https://user-images.githubusercontent.com/47190503/57294587-c0718e80-70e5-11e9-928f-1b17819ab9d4.PNG)
@@ -284,12 +283,13 @@ there is special interaction between speed shift and notification|
 ![BOM SS3](https://user-images.githubusercontent.com/47190503/57315205-bf098b80-7110-11e9-9b54-a3abf3e661ff.PNG)
 
 
-## Subsystem 4
+## Subsystem 4 :STORAGE UNIT
 ![subsystem 4](https://user-images.githubusercontent.com/47190503/57293233-b188dd00-70e1-11e9-98d0-ebbc3286cb81.PNG)
 ## storage unit
 
 ## Bill of materials
 ![BOM SS4](https://user-images.githubusercontent.com/47190503/57315277-e19ba480-7110-11e9-9ce5-f5e53bc63bd1.PNG)
 
-
+## Entire System                                        
+![final design](https://user-images.githubusercontent.com/47190503/57289886-e133e700-70d9-11e9-852e-dc80b3cab860.PNG)
 
