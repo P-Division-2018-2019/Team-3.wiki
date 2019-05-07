@@ -313,16 +313,40 @@ Sub system name: MOVEMENT
 Fabrication Plan:
 ![fab1_mov](https://user-images.githubusercontent.com/47190503/57323774-06e5de00-7124-11e9-84ce-9c68808d5e57.PNG)
 ![WhatsApp Image 2019-05-08 at 12 15 44 AM](https://user-images.githubusercontent.com/47190503/57325008-b91ea500-7126-11e9-8a1c-b41fbd52bf09.jpeg)
+## sub system 1
+|             |sub system 2|sub system 3|sub system 4|
+|-------------|-------------|--------|--------------|
+|energy interaction|0| 0 | 1|
+|data interaction|1 |0|1|
+|material interaction|0|0 |0|
+|spacial interaction|0 |0 |1 |
+
 
 sprint 2:
 sub system name: DIGGING
 Fabrication plan:
 ![fb 2](https://user-images.githubusercontent.com/47190503/57325688-3c8cc600-7128-11e9-95a6-3454240e5d42.PNG)
+## sub system 2
+|             |sub system 1|   sub system 3| sub system 4|
+|-------------|------------|-------------|-----------|
+|energy interaction |0 |1 |1 |
+|data interaction |1 |0 |0 |
+|material interaction |0 |1 |0 |
+|spacial interaction |0 |1 |0|
+
 
 sprint 3:
 sub system name: Gather the sample
 Fabrication plan:
 ![fb 2](https://user-images.githubusercontent.com/47190503/57325688-3c8cc600-7128-11e9-95a6-3454240e5d42.PNG)
+## sub system 3
+|              |sub system 1|   sub system 2| sub system 4|
+|-------------|------------|-------------|-----------|
+|energy interaction |1  |1 |0            |
+|data interaction |1| 1|0 |
+|material interaction |0|1 |0 |
+|spacial interaction |0 |1 |0|
+
 
 sprint 4:
 sub system name :storage unit
