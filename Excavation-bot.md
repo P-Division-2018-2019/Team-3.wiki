@@ -282,5 +282,8 @@ there is special interaction between speed shift and notification|
 ## subsystem 2
 ![digging image](https://user-images.githubusercontent.com/46956130/57295092-50fc9e80-70e7-11e9-80c6-2e5586a4471c.PNG)
 
+## subsystem 3
+![passage movement](https://user-images.githubusercontent.com/46956130/57295189-9a4cee00-70e7-11e9-8e3a-03fc551d8010.PNG)
+
 
 
