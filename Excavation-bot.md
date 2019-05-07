@@ -50,7 +50,7 @@
 |    01   |Portable    |
 |    02   | It is semi automated    |
 |    03   | It should have carrying capacity|
-|    04   | Remotelly control        |
+|    04   | Bluetooth control        |
 
 ## 1.2 prioritize the identified design objectives.
 ## priority among various objectives is set through a technique called pair-wise comparison chart(PCC)
@@ -58,36 +58,35 @@
 |---------|------|-------------|----------------|-----------------|-----------|
 |Portibility|xxxx|0   |          0             |        0          |  0|
 |Semi-automated|  1| xxxx| 1           |   0    |        2            |
-|Remotely control|      1   |      0   |       xxxx    |0        |      1          |
+|Bluetooth control|      1   |      0   |       xxxx    |0        |      1          |
 |Carrying capacity|  1   |       1      |  1          |xxxx           |         3      |
 
 
 ## Rank the objectives in order of decreasing value of importance and the list is: 
 ### 1.Carrying capacity. 
 ### 2.semi-automated.
-### 3.Remotely  control.
+### 3.bluetooth  control.
 ### 4.portable.
 ###  Based on the information gathered through interaction with client,initial survey and completing phase 
 ## The problem definition is formulated as fallow:
 ## problem definition version 1.1:
-### Design a excavation bot which has carrying capacity,should be semi automated,controlled by remote must be portables with wheels. 
+### Design a excavation bot which has carrying capacity,should be semi automated,controlled by bluetooth must be portables with wheels. 
 ## 1.3 Identify constraints:
 ### 1.The cost should be 3000 rupees.
 ### 2.The weight of bot should not exceed 2 kg.
-### 3.The bot should be completed within 2 months.
-### 4.The dimensions should be 30*25 cm.
-### 5.Movement of the bot should be through wheels.
-### 6.It should carry up to 500 grams.
+### 3.The dimensions should be 30*25 cm.
+### 4.Movement of the bot should be through wheels.
+### 5.It should carry up to 500 grams.
 ## Problem definition version 1.2:
-### Design a excavation bot which has carrying capacity,semi-automated,controlled by remote and must be portable by wheels.It should cost 3000 rupees, weigh about 2 kg,dimensions should be 30*25 cm ,should possess the tracked wheels for movement,should be ready within 2 months.  
+### Design a excavation bot which has carrying capacity,semi-automated,controlled by remote and must be portable by wheels.It should cost 3000 rupees, weigh about 2 kg,dimensions should be 30*25 cm ,should possess the tracked wheels for movement.  
 ## 1.3 Establish functions:
 ### 1.Forward and backward movement.
 ### 2.Digging.
 ### 3.It carries and put offs the load.
-### 4.It will sense the nearby object.
-### 5.It rotates 180 degree.
+### 4.Upward and downward movement of passage.
+### 5.Rotation of bucket wheel.
 ## Problem definition version 1.3
-### Design a excavation which has carrying capacity,should be semi-automated,controlled by remote and must be portable with wheels.It should cost 3000 rupees ,weigh about 2kg,dimensions should be 30*25 cm,should possess traced wheel for movement and should be ready within 2 months.The function of bot is digging,it will sense the near objects,forward and backward movement,carries and put offs the load,rotates 180 degree.
+### Design a excavation bot which has carrying capacity, should be semi-automated, controlled by bluetooth and must be portable with wheels. It should cost 3000 rupees ,weigh about 2kg,dimensions should be 30*25 cm, should possess traced wheel for movement .The function of bot is digging, forward and backward movement, upward and downward movement of passage ,rotation of bucket wheel and carries and put offs the load.
 ## Template for conceptual design
 ## Task 2.2: List the input, output of the system and represent black box model
 |input       |output           |
