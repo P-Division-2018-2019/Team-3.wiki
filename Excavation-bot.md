@@ -250,6 +250,8 @@ there is special interaction between speed shift and notification|
 |energy flow between notification and speed shift.data flow between 1 and 3 after complete the task.the notification is constraint of speed shift|
 ## Functional tree vs Component hierarchy
 ![function](https://user-images.githubusercontent.com/46952076/54063001-a45d8800-422f-11e9-883b-e9d4735f5a0a.PNG)
+
+
                                          
 
 
