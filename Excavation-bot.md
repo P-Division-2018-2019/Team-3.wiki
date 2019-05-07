@@ -112,8 +112,6 @@
 
 
 ## 2.3.2 write the glass box representation of the system in terms of functional blocks (requirements in the system with respect to user actions)
-<img width="528" alt="glass box2" src="https://user-images.githubusercontent.com/46956130/52833573-5f987280-3103-11e9-8cef-ceee8ecd2559.PNG">
-
 
 
 
