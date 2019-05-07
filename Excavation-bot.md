@@ -305,6 +305,8 @@ there is special interaction between speed shift and notification|
 Sprint 1:
 Sub system name: MOVEMENT
 
+Fabrication Plan:
+![fab1_mov](https://user-images.githubusercontent.com/47190503/57323774-06e5de00-7124-11e9-84ce-9c68808d5e57.PNG)
 
 
 
