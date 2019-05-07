@@ -321,10 +321,14 @@ there is special interaction between speed shift and notification|
 |material interaction|0|0 |0|
 |spacial interaction|0 |0 |1 |
 ### Program:
+![m1](https://user-images.githubusercontent.com/46956676/57330511-e3c32a80-7133-11e9-826c-c7f850d1217f.PNG)
 
+![m2](https://user-images.githubusercontent.com/46956676/57330547-fb021800-7133-11e9-9269-acd18ed81963.PNG)
 
-sprint 2:
-sub system name: DIGGING
+![m3](https://user-images.githubusercontent.com/46956676/57330571-10774200-7134-11e9-93ad-fb9fbb5fc234.PNG)
+
+## sprint 2:
+## sub system name: DIGGING
 ### Fabrication plan:
 ![fb 2](https://user-images.githubusercontent.com/47190503/57325688-3c8cc600-7128-11e9-95a6-3454240e5d42.PNG)
 ### Interaction aspect detail:
@@ -350,6 +354,8 @@ sub system name: DIGGING
 |spacial interaction |0 |1 |0|
 ###  Program:
 ![333 carry1](https://user-images.githubusercontent.com/46956676/57329640-d5740f00-7131-11e9-9287-f1fbfd6b3344.PNG)
+
+![333carry2](https://user-images.githubusercontent.com/46956676/57330478-c8f0b600-7133-11e9-8603-0c2c35d2f4a8.PNG)
 
 ##  sprint 4:
 ##  sub system name :storage unit
