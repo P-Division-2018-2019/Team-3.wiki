@@ -261,8 +261,7 @@ there is special interaction between speed shift and notification|
 ## circuit diagram
 ![movement](https://user-images.githubusercontent.com/47190503/57294144-573d4b80-70e4-11e9-931b-15f71f03a390.PNG)
 ## flow chart of the subsystem 1:
-![movement](https://user-images.githubusercontent.com/46956130/57294872-a5ebe500-70e6-11e9-90dc-6c71973c97db.PNG)
-
+![movement 1](https://user-images.githubusercontent.com/46956130/57296563-e9485280-70ea-11e9-94ad-39957e054f42.PNG)
 
 ## Subsystem 2
 ![subsystem 2](https://user-images.githubusercontent.com/47190503/57290992-2bb66300-70dc-11e9-96bc-9dfc2731bebd.PNG)
