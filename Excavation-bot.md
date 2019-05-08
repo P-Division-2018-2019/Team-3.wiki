@@ -326,6 +326,8 @@ there is special interaction between speed shift and notification|
 ![m2](https://user-images.githubusercontent.com/46956676/57330547-fb021800-7133-11e9-9269-acd18ed81963.PNG)
 
 ![m3](https://user-images.githubusercontent.com/46956676/57330571-10774200-7134-11e9-93ad-fb9fbb5fc234.PNG)
+Functionality test plan
+The bot moved forward,backward,right and left .
 
 ## sprint 2:
 ## sub system name: DIGGING
@@ -340,7 +342,8 @@ there is special interaction between speed shift and notification|
 |spacial interaction |0 |1 |0|
 ### Program:
 ![222digging](https://user-images.githubusercontent.com/46956676/57329597-b83f4080-7131-11e9-98ea-d67613a77852.PNG)
-
+Functionality test plan
+The bucket wheel rotated .
 ## sprint 3:
 ## sub system name: Gather the sample
 ###  Fabrication plan:
@@ -356,8 +359,10 @@ there is special interaction between speed shift and notification|
 ![333 carry1](https://user-images.githubusercontent.com/46956676/57329640-d5740f00-7131-11e9-9287-f1fbfd6b3344.PNG)
 
 ![333carry2](https://user-images.githubusercontent.com/46956676/57330478-c8f0b600-7133-11e9-8603-0c2c35d2f4a8.PNG)
-
+Functionality test plan
+the passage moved upward and downward.
 ##  sprint 4:
 ##  sub system name :storage unit
 ### Fabrication plan:
 ![fab 4](https://user-images.githubusercontent.com/47190503/57326282-c5f0c800-7129-11e9-92ac-ca1ad7e1c737.PNG)
+
