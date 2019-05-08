@@ -332,6 +332,25 @@ there is special interaction between speed shift and notification|
 ### The bot moved forward,backward,right and left .
 
 ## sprint 2:
+## sub system name: Gather the sample
+###  Fabrication plan:
+![fb 2](https://user-images.githubusercontent.com/47190503/57325688-3c8cc600-7128-11e9-95a6-3454240e5d42.PNG)
+## Interaction aspect detail:
+|              |sub system 1|   sub system 2| sub system 4|
+|-------------|------------|-------------|-----------|
+|energy interaction |1  |1 |0            |
+|data interaction |1| 1|0 |
+|material interaction |0|1 |0 |
+|spacial interaction |0 |1 |0|
+###  Program:
+![333 carry1](https://user-images.githubusercontent.com/46956676/57329640-d5740f00-7131-11e9-9287-f1fbfd6b3344.PNG)
+
+![333carry2](https://user-images.githubusercontent.com/46956676/57330478-c8f0b600-7133-11e9-8603-0c2c35d2f4a8.PNG)
+
+## Functionality test plan
+### The passage moved upward and downward.
+
+## sprint 3:
 ## sub system name: DIGGING
 ### Fabrication plan:
 ![fb 2](https://user-images.githubusercontent.com/47190503/57325688-3c8cc600-7128-11e9-95a6-3454240e5d42.PNG)
@@ -350,25 +369,6 @@ there is special interaction between speed shift and notification|
 
 ## Functionality test plan
 ### The bucket wheel rotated .
-
-## sprint 3:
-## sub system name: Gather the sample
-###  Fabrication plan:
-![fb 2](https://user-images.githubusercontent.com/47190503/57325688-3c8cc600-7128-11e9-95a6-3454240e5d42.PNG)
-## Interaction aspect detail:
-|              |sub system 1|   sub system 2| sub system 4|
-|-------------|------------|-------------|-----------|
-|energy interaction |1  |1 |0            |
-|data interaction |1| 1|0 |
-|material interaction |0|1 |0 |
-|spacial interaction |0 |1 |0|
-###  Program:
-![333 carry1](https://user-images.githubusercontent.com/46956676/57329640-d5740f00-7131-11e9-9287-f1fbfd6b3344.PNG)
-
-![333carry2](https://user-images.githubusercontent.com/46956676/57330478-c8f0b600-7133-11e9-8603-0c2c35d2f4a8.PNG)
-
-## Functionality test plan
-### The passage moved upward and downward.
 
 ##  sprint 4:
 ##  sub system name :storage unit
