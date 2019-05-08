@@ -336,6 +336,8 @@ there is special interaction between speed shift and notification|
 ###  Fabrication plan:
 ![fb 2](https://user-images.githubusercontent.com/47190503/57325688-3c8cc600-7128-11e9-95a6-3454240e5d42.PNG)
 
+![WhatsApp Image 2019-05-08 at 9 02 52 AM](https://user-images.githubusercontent.com/47190503/57347991-0a07bb00-7172-11e9-8194-8a9214ee50b3.jpeg)
+
 
 
 ## Interaction aspect detail:
