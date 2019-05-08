@@ -335,6 +335,9 @@ there is special interaction between speed shift and notification|
 ## sub system name: Gather the sample
 ###  Fabrication plan:
 ![fb 2](https://user-images.githubusercontent.com/47190503/57325688-3c8cc600-7128-11e9-95a6-3454240e5d42.PNG)
+
+![WhatsApp Image 2019-05-08 at 9 02 52 AM (1)](https://user-images.githubusercontent.com/47190503/57347836-530b3f80-7171-11e9-8402-d698b4547f1c.jpeg)
+
 ## Interaction aspect detail:
 |              |sub system 1|   sub system 2| sub system 4|
 |-------------|------------|-------------|-----------|
