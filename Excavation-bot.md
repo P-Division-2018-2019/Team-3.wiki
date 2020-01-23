@@ -18,7 +18,7 @@
 
 
 
-###  Designers: Komal,Ashritha.
+###  Designers: Komal.
 ###  Client: Miss Jyothi Gadad.
 ###  Users: Mallikarjun,Naveen.
 |                               Questions such as                                                           |
